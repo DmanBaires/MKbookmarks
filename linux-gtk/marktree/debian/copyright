@@ -1,0 +1,9 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: marktree
+Source: https://github.com/marktree/marktree-gtk
+
+Files: *
+Copyright: 2026 MarkTree Contributors
+License: Apache-2.0
+ On Debian systems, the complete text of the Apache-2.0 license
+ can be found in `/usr/share/common-licenses/Apache-2.0'.

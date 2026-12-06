@@ -1,0 +1,6 @@
+{
+  "name": "MarkTree — XFCE & Debian 13 Bookmark Manager",
+  "description": "Centralized cross-browser GTK bookmark manager with hierarchical folders, Trilium-style hierarchical tags, smart folders, FTS5 search, .deb packaging, and CSV/ODS/PDF exports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

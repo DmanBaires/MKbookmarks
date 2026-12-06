@@ -1,0 +1,4 @@
+bin/marktree usr/bin/
+marktree_app/* usr/share/marktree/marktree_app/
+data/marktree.desktop usr/share/applications/
+data/marktree.svg usr/share/icons/hicolor/scalable/apps/

@@ -1,0 +1,13 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=MarkTree Bookmarks
+GenericName=Hierarchical Bookmark Manager
+Comment=Centralized cross-browser bookmark manager with hierarchical tags, smart folders, and exports
+Exec=marktree
+Icon=marktree
+Terminal=false
+Categories=Network;Utility;GTK;X-XFCE;
+Keywords=bookmarks;links;tags;xfce;trilium;browser;
+StartupNotify=true
+StartupWMClass=marktree

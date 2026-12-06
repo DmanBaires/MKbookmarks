@@ -1,0 +1,14 @@
+#!/usr/bin/env python3
+import sys
+from pathlib import Path
+
+APP_SHARE = Path("/usr/share/marktree")
+if APP_SHARE.is_dir():
+    sys.path.insert(0, str(APP_SHARE))
+else:
+    sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+
+from marktree_app.ui import run
+
+if __name__ == "__main__":
+    raise SystemExit(run())
