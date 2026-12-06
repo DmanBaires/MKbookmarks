@@ -20,6 +20,7 @@ install -m 0644 "$SRC_DIR/marktree_app/"*.py "$STAGE_DIR/usr/share/marktree/mark
 install -m 0644 "$SRC_DIR/data/marktree.desktop" "$STAGE_DIR/usr/share/applications/marktree.desktop"
 install -m 0644 "$SRC_DIR/data/marktree.svg" "$STAGE_DIR/usr/share/icons/hicolor/scalable/apps/marktree.svg"
 install -m 0644 "$SRC_DIR/debian/copyright" "$STAGE_DIR/usr/share/doc/marktree/copyright"
+install -m 0644 "$SRC_DIR/README.md" "$STAGE_DIR/usr/share/doc/marktree/README.md"
 
 cat > "$STAGE_DIR/DEBIAN/control" <<'EOF'
 Package: marktree
